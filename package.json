@@ -1,0 +1,23 @@
+{
+  "name": "task-tracker-cli",
+  "version": "1.0.0",
+  "bin": {
+    "task-cli": "./index.js"
+  },
+  "description": "",
+  "homepage": "https://github.com/Ankur806050/Task-Tracker-CLI#readme",
+  "bugs": {
+    "url": "https://github.com/Ankur806050/Task-Tracker-CLI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ankur806050/Task-Tracker-CLI.git"
+  },
+  "license": "ISC",
+  "author": "Ankur Gupta",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
